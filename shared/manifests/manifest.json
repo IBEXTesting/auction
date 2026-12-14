@@ -1,0 +1,56 @@
+{
+  "$schema": "standard:games/common/definition/GameDefinition.json",
+  "description": "A first-price sealed-bid auction with private values: each round, every bidder bids once for one item; the highest bid wins and pays its own bid.",
+  "examples": [
+    {
+      "id": "automata",
+      "label": "Automata only",
+      "description": "Four bots (equilibrium, truthful, shader, random), 3 rounds: press Run, and choose a phase to stop after to see what it produced. The game the tests use.",
+      "file": "automata.json"
+    },
+    {
+      "id": "play",
+      "label": "Play",
+      "description": "You take seat 1; three bots play the other seats. 10 rounds.",
+      "file": "play.json"
+    }
+  ],
+  "roles": [
+    "bidder"
+  ],
+  "phases": [
+    {
+      "name": "introduction",
+      "components": [
+        {
+          "type": "standard:ready"
+        }
+      ]
+    },
+    {
+      "name": "bid",
+      "components": [
+        {
+          "type": "game:components/bid"
+        },
+        {
+          "type": "standard:phase_timeout"
+        }
+      ]
+    },
+    {
+      "name": "results",
+      "components": [
+        {
+          "type": "game:components/results"
+        },
+        {
+          "type": "standard:ready"
+        },
+        {
+          "type": "standard:phase_timeout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitBidMeta",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/MessageMeta"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/MessageMeta.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "submit-bid"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2633 @@
+{
+  "game": "local.auction",
+  "phases": [
+    {
+      "round": 1,
+      "phase": "introduction",
+      "sent": [
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 1,
+            "phase": "introduction"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "2": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "3": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "4": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        }
+      }
+    },
+    {
+      "round": 1,
+      "phase": "bid",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 1,
+            "phase": "bid"
+          }
+        },
+        {
+          "to": [
+            1
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 33
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 1
+          }
+        },
+        {
+          "to": [
+            2
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 31
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 2
+          }
+        },
+        {
+          "to": [
+            3
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 33
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 3
+          }
+        },
+        {
+          "to": [
+            4
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 22
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "1": {
+                  "bid": 33
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0,
+                  "value": 45
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "2": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "2": {
+                  "bid": 31
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 31
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "3": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "3": {
+                  "bid": 33
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 0,
+                  "value": 66
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        },
+        "4": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "4": {
+                  "bid": 22
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 62
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": []
+        }
+      }
+    },
+    {
+      "round": 1,
+      "phase": "results",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 1,
+            "phase": "results"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0,
+                  "value": 45
+                }
+              },
+              "bids": {
+                "1": {
+                  "bid": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 31
+                }
+              },
+              "bids": {
+                "2": {
+                  "bid": 31
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 0,
+                  "value": 66
+                }
+              },
+              "bids": {
+                "3": {
+                  "bid": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 62
+                }
+              },
+              "bids": {
+                "4": {
+                  "bid": 22
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "phase": "introduction",
+      "sent": [
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 2,
+            "phase": "introduction"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "phase": "bid",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 2,
+            "phase": "bid"
+          }
+        },
+        {
+          "to": [
+            1
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 60
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 1
+          }
+        },
+        {
+          "to": [
+            2
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 29
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 2
+          }
+        },
+        {
+          "to": [
+            3
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 2
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 3
+          }
+        },
+        {
+          "to": [
+            4
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "1": {
+                  "bid": 60
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0,
+                  "value": 80
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "2": {
+                  "bid": 29
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 29
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "3": {
+                  "bid": 2
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33,
+                  "value": 4
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "4": {
+                  "bid": 4
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 6
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "phase": "results",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 2,
+            "phase": "results"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 60,
+                "players": {
+                  "1": {
+                    "value": 80,
+                    "bid": 60,
+                    "won": true,
+                    "payoff": 20,
+                    "balance": 20
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 0,
+                  "value": 80
+                }
+              },
+              "bids": {
+                "1": {
+                  "bid": 60
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "1": {
+                    "value": 80,
+                    "bid": 60,
+                    "won": true,
+                    "payoff": 20,
+                    "balance": 20
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 60,
+                "players": {
+                  "2": {
+                    "value": 29,
+                    "bid": 29,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 29
+                }
+              },
+              "bids": {
+                "2": {
+                  "bid": 29
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "2": {
+                    "value": 29,
+                    "bid": 29,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 60,
+                "players": {
+                  "3": {
+                    "value": 4,
+                    "bid": 2,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33,
+                  "value": 4
+                }
+              },
+              "bids": {
+                "3": {
+                  "bid": 2
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "3": {
+                    "value": 4,
+                    "bid": 2,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 60,
+                "players": {
+                  "4": {
+                    "value": 6,
+                    "bid": 4,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 6
+                }
+              },
+              "bids": {
+                "4": {
+                  "bid": 4
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "4": {
+                    "value": 6,
+                    "bid": 4,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "phase": "introduction",
+      "sent": [
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 3,
+            "phase": "introduction"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 20
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "1": {
+                    "value": 80,
+                    "bid": 60,
+                    "won": true,
+                    "payoff": 20,
+                    "balance": 20
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "2": {
+                    "value": 29,
+                    "bid": 29,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "3": {
+                    "value": 4,
+                    "bid": 2,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "4": {
+                    "value": 6,
+                    "bid": 4,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "phase": "bid",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 3,
+            "phase": "bid"
+          }
+        },
+        {
+          "to": [
+            1
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 13
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 1
+          }
+        },
+        {
+          "to": [
+            2
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 33
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 2
+          }
+        },
+        {
+          "to": [
+            3
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 20
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 3
+          }
+        },
+        {
+          "to": [
+            4
+          ],
+          "type": "bid-confirmed",
+          "payload": {
+            "bid": 8
+          }
+        },
+        {
+          "to": "all",
+          "type": "bid-progress",
+          "payload": {
+            "answered": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "1": {
+                  "bid": 13
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 20,
+                  "value": 18
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "1": {
+                    "value": 80,
+                    "bid": 60,
+                    "won": true,
+                    "payoff": 20,
+                    "balance": 20
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "2": {
+                  "bid": 33
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "2": {
+                    "value": 29,
+                    "bid": 29,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "3": {
+                  "bid": 20
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33,
+                  "value": 41
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "3": {
+                    "value": 4,
+                    "bid": 2,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "game:components/bid": {
+              "bids": {
+                "4": {
+                  "bid": 8
+                }
+              },
+              "answered": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 93
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "4": {
+                    "value": 6,
+                    "bid": 4,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "phase": "results",
+      "sent": [
+        {
+          "to": "all",
+          "type": "set-timer",
+          "payload": {}
+        },
+        {
+          "to": "all",
+          "type": "phase-transition",
+          "payload": {
+            "round": 3,
+            "phase": "results"
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 1,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 2,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 3,
+            "totalExpected": 4
+          }
+        },
+        {
+          "to": "all",
+          "type": "ready-received",
+          "payload": {
+            "readyCount": 4,
+            "totalExpected": 4
+          }
+        }
+      ],
+      "end": {
+        "1": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 18,
+                    "bid": 13,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 20
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "1": {
+                  "balance": 20,
+                  "value": 18
+                }
+              },
+              "bids": {
+                "1": {
+                  "bid": 13
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 45,
+                    "bid": 33,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "1": {
+                    "value": 80,
+                    "bid": 60,
+                    "won": true,
+                    "payoff": 20,
+                    "balance": 20
+                  }
+                }
+              }
+            },
+            {
+              "round": 3,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "1": {
+                    "value": 18,
+                    "bid": 13,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 20
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "2": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 33,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "2": {
+                  "balance": 0,
+                  "value": 33
+                }
+              },
+              "bids": {
+                "2": {
+                  "bid": 33
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 31,
+                    "bid": 31,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "2": {
+                    "value": 29,
+                    "bid": 29,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 3,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "2": {
+                    "value": 33,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "3": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 41,
+                    "bid": 20,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "3": {
+                  "balance": 33,
+                  "value": 41
+                }
+              },
+              "bids": {
+                "3": {
+                  "bid": 20
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 66,
+                    "bid": 33,
+                    "won": true,
+                    "payoff": 33,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "3": {
+                    "value": 4,
+                    "bid": 2,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            },
+            {
+              "round": 3,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "3": {
+                    "value": 41,
+                    "bid": 20,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 33
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "4": {
+          "components": {
+            "game:components/results": {
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 93,
+                    "bid": 8,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            "standard:ready": {
+              "readyPlayers": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "totalExpected": 4
+            },
+            "standard:phase_timeout": {
+              "expired": false
+            }
+          },
+          "properties": {
+            "computed": {
+              "totalRounds": 3,
+              "own": {
+                "4": {
+                  "balance": 0,
+                  "value": 93
+                }
+              },
+              "bids": {
+                "4": {
+                  "bid": 8
+                }
+              }
+            },
+            "primitive": {}
+          },
+          "results": [
+            {
+              "round": 1,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 62,
+                    "bid": 22,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 2,
+              "settled": {
+                "price": 60,
+                "players": {
+                  "4": {
+                    "value": 6,
+                    "bid": 4,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            },
+            {
+              "round": 3,
+              "settled": {
+                "price": 33,
+                "players": {
+                  "4": {
+                    "value": 93,
+                    "bid": 8,
+                    "won": false,
+                    "payoff": 0,
+                    "balance": 0
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "round": 1,
+      "settled": {
+        "price": 33,
+        "players": {
+          "1": {
+            "value": 45,
+            "bid": 33,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          },
+          "2": {
+            "value": 31,
+            "bid": 31,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          },
+          "3": {
+            "value": 66,
+            "bid": 33,
+            "won": true,
+            "payoff": 33,
+            "balance": 33
+          },
+          "4": {
+            "value": 62,
+            "bid": 22,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "settled": {
+        "price": 60,
+        "players": {
+          "1": {
+            "value": 80,
+            "bid": 60,
+            "won": true,
+            "payoff": 20,
+            "balance": 20
+          },
+          "2": {
+            "value": 29,
+            "bid": 29,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          },
+          "3": {
+            "value": 4,
+            "bid": 2,
+            "won": false,
+            "payoff": 0,
+            "balance": 33
+          },
+          "4": {
+            "value": 6,
+            "bid": 4,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "settled": {
+        "price": 33,
+        "players": {
+          "1": {
+            "value": 18,
+            "bid": 13,
+            "won": false,
+            "payoff": 0,
+            "balance": 20
+          },
+          "2": {
+            "value": 33,
+            "bid": 33,
+            "won": true,
+            "payoff": 0,
+            "balance": 0
+          },
+          "3": {
+            "value": 41,
+            "bid": 20,
+            "won": false,
+            "payoff": 0,
+            "balance": 33
+          },
+          "4": {
+            "value": 93,
+            "bid": 8,
+            "won": false,
+            "payoff": 0,
+            "balance": 0
+          }
+        }
+      }
+    }
+  ]
+}

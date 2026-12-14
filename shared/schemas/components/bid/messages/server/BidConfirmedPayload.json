@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BidConfirmedPayload",
+  "description": "Sent to the bidder whose bid was accepted.",
+  "x-meta": {
+    "extends": "standard:components/common/messages/server/MessagePayload"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/server/MessagePayload.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "bid": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "bid"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

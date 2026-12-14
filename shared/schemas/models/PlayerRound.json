@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlayerRound",
+  "description": "One bidder's settled round. Private: each bidder sees only their own.",
+  "type": "object",
+  "properties": {
+    "value": { "type": "integer", "minimum": 0, "maximum": 100, "description": "The bidder's value this round." },
+    "bid": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100,
+      "x-meta": { "tsType": "number | null" },
+      "description": "The bid, or null: no bid in time."
+    },
+    "won": { "type": "boolean", "description": "Whether this bidder won the item." },
+    "payoff": { "type": "integer", "description": "value - price for the winner (below 0 when the bid was above the value), else 0." },
+    "balance": { "type": "integer", "description": "The balance after this round: the last balance + payoff." }
+  },
+  "required": ["value", "bid", "won", "payoff", "balance"],
+  "additionalProperties": false
+}

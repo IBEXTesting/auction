@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificPrimitiveProperties",
+  "description": "The draws of an auction session, made in advance (scripts/draw.mjs), and the random bot's seed.",
+  "x-meta": {
+    "extends": "standard:games/common/configuration/GamePrimitiveProperties"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:games/common/configuration/GamePrimitiveProperties.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "drawSeed": {
+          "type": "integer",
+          "description": "The seed scripts/draw.mjs drew the values and tie-break orders from. A record of how they were made; the game reads draws."
+        },
+        "draws": {
+          "type": "array",
+          "items": {
+            "$ref": "game:models/RoundDraw.json"
+          },
+          "description": "One entry per round, in order."
+        },
+        "botSeed": {
+          "type": "integer",
+          "description": "Seed of the random bot, combined with the round and its player number. 1 when left out."
+        }
+      },
+      "required": [
+        "drawSeed",
+        "draws"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

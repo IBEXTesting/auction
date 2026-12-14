@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RoundDraw",
+  "description": "What was drawn in advance for one round.",
+  "type": "object",
+  "properties": {
+    "values": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "description": "Each bidder's private value, keyed by player number."
+    },
+    "tieBreak": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "description": "Every player number once: among bidders tied for the highest bid, the first in this order wins."
+    }
+  },
+  "required": [
+    "values",
+    "tieBreak"
+  ],
+  "additionalProperties": false
+}
