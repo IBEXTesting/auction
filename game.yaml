@@ -1,0 +1,10 @@
+# The game's identity, and the setup its developer recommends. A game knows only
+# its name: its organization is where it sits (games/<organization>/auction in a
+# workspace, local anywhere else), and its full name, <organization>.auction, is
+# computed from it.
+id: auction                  # the game's name: its folder's name, lowercase words separated by underscores
+name: "Auction"              # the name people see; may clash between games
+setup:
+  ibex: { certified: ["0.16.0"] }   # the ibex versions the game is certified on (its tests passed on them): add one after certifying on it
+# This folder is a release's dist (npx ibex release): the game installed to serve it, without its source.
+release: { version: "0.1.0", commit: "1081d3621ff530562ebebff35e5df9586effa740" }

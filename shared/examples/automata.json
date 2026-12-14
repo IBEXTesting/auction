@@ -1,0 +1,97 @@
+{
+  "rounds": 3,
+  "players": {
+    "definitions": [
+      {
+        "role": "bidder",
+        "playerNumber": 1,
+        "automaton": {
+          "strategy": "equilibrium"
+        }
+      },
+      {
+        "role": "bidder",
+        "playerNumber": 2,
+        "automaton": {
+          "strategy": "truthful"
+        }
+      },
+      {
+        "role": "bidder",
+        "playerNumber": 3,
+        "automaton": {
+          "strategy": "shader"
+        }
+      },
+      {
+        "role": "bidder",
+        "playerNumber": 4,
+        "automaton": {
+          "strategy": "random"
+        }
+      }
+    ]
+  },
+  "phaseConfigurations": {
+    "bid": {
+      "standard:phase_timeout": {
+        "seconds": 5
+      }
+    },
+    "results": {
+      "standard:phase_timeout": {
+        "seconds": 5
+      }
+    }
+  },
+  "properties": {
+    "primitive": {
+      "botSeed": 1,
+      "drawSeed": 2026,
+      "draws": [
+        {
+          "values": {
+            "1": 45,
+            "2": 31,
+            "3": 66,
+            "4": 62
+          },
+          "tieBreak": [
+            3,
+            2,
+            4,
+            1
+          ]
+        },
+        {
+          "values": {
+            "1": 80,
+            "2": 29,
+            "3": 4,
+            "4": 6
+          },
+          "tieBreak": [
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "values": {
+            "1": 18,
+            "2": 33,
+            "3": 41,
+            "4": 93
+          },
+          "tieBreak": [
+            2,
+            4,
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bid",
+  "description": "One bidder's accepted bid in a round.",
+  "type": "object",
+  "properties": {
+    "bid": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "at": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Game time (ms) the bid arrived."
+    }
+  },
+  "required": [
+    "bid",
+    "at"
+  ],
+  "additionalProperties": false
+}

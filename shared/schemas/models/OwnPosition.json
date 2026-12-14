@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OwnPosition",
+  "description": "What a bidder starts the round with. Private: each bidder's snapshot carries only their own.",
+  "type": "object",
+  "properties": {
+    "balance": {
+      "type": "number",
+      "description": "Points earned in the earlier rounds; 0 in the first."
+    },
+    "value": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "This round's private value, written when the bid phase begins."
+    }
+  },
+  "required": [
+    "balance"
+  ],
+  "additionalProperties": false
+}

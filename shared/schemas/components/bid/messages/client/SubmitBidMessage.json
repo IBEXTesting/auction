@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SubmitBidMessage",
+  "x-meta": {
+    "extends": "standard:components/common/messages/client/ClientMessage"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/client/ClientMessage.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "meta": {
+          "$ref": "game:components/bid/messages/client/SubmitBidMeta.json"
+        },
+        "payload": {
+          "$ref": "game:components/bid/messages/client/SubmitBidPayload.json"
+        }
+      },
+      "required": [
+        "meta",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

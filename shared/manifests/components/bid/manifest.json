@@ -1,0 +1,13 @@
+{
+  "$schema": "standard:components/common/Component.json",
+  "name": "bid",
+  "dependencies": [],
+  "clientMessages": [
+    "submit-bid"
+  ],
+  "serverMessages": [
+    "bid-confirmed",
+    "bid-refused",
+    "bid-progress"
+  ]
+}

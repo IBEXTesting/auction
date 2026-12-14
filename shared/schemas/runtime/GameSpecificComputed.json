@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GameSpecificComputed",
+  "description": "Runtime computed data for an auction session. Cleared at the start of each round. Every map is keyed by player number.",
+  "x-meta": {
+    "extends": "standard:games/common/runtime/GameGenericComputed"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:games/common/runtime/GameGenericComputed.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "totalRounds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Rounds in the game, added to every snapshot by GameSpecificInstance."
+        },
+        "own": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "game:models/OwnPosition.json"
+          },
+          "description": "Written by RoundBeginningHook. Each bidder's snapshot carries only their own entry."
+        },
+        "bids": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "game:models/HandedBid.json"
+          },
+          "description": "Written by BidAfterPhaseHook. Each bidder's snapshot carries only their own entry."
+        }
+      },
+      "additionalProperties": false
+    }
+  ]
+}

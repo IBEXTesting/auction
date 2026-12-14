@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BidProgressMeta",
+  "x-meta": {
+    "extends": "standard:components/common/messages/server/MessageMeta"
+  },
+  "allOf": [
+    {
+      "$ref": "standard:components/common/messages/server/MessageMeta.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "bid-progress"
+        }
+      },
+      "required": [
+        "type"
+      ]
+    }
+  ]
+}
